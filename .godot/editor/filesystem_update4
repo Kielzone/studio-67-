@@ -1,3 +1,4 @@
 res://scene/talking.tscn
-res://scrips/main.gd
-res://scrips/TalkingStage.gd
+res://Main_Menu.gd
+res://scene/Main_menu.tscn
+res://scrips/Main_Menu.gd

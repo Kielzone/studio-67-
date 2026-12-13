@@ -1,6 +1,10 @@
+TextureButton
+TextureRect
 VBoxContainer
+CenterContainer
+BoxContainer
+ColorRect
 RichTextLabel
 Label
 MarginContainer
 PanelContainer
-TextureRect

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bt4v71oquepeq" path="res://scrips/TalkingStage.gd" id="1_l25p7"]
 
-[node name="Control" type="Control" unique_id=299080266]
+[node name="MainMenu" type="Control" unique_id=299080266]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
