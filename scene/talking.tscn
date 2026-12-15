@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dh6muntagaxe3"]
 
-[ext_resource type="Script" uid="uid://bt4v71oquepeq" path="res://scrips/TalkingStage.gd" id="1_l25p7"]
+[ext_resource type="Script" uid="uid://bt4v71oquepeq" path="res://Scrips/TalkingStage.gd" id="1_81ir8"]
 
 [node name="MainMenu" type="Control" unique_id=299080266]
 layout_mode = 3
@@ -9,7 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_l25p7")
+script = ExtResource("1_81ir8")
 
 [node name="Background" type="TextureRect" parent="." unique_id=1455353735]
 layout_mode = 0

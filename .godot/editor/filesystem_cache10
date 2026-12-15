@@ -1,14 +1,41 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1797136103
-::res://asset/::1797130624
-::res://asset/sprites/::1797130696
-[TITLE CARD].png::CompressedTexture2D::6989671221490162694::1797130696::1797130696::1::::<><><>0<>0<>e32941f05322c7d8139de67d1749af01<>res://.godot/imported/[TITLE CARD].png-04ed6a70052f07a8b9dfc239a2fb76c6.ctex::
-::res://levels/::1796600118
-::res://scene/::1797136103
-main.tscn::PackedScene::2302010345415989318::1796601105::0::1::::<><><>0<>0<><>::uid://b8w0sfi6bol3q::::res://scrips/main.gd
-Main_menu.tscn::PackedScene::8908097345233768940::1797136981::0::1::::<><><>0<>0<><>::uid://b7egk7rj373au::::res://Main_Menu.gd<>uid://c6t34mtmakmju::::res://asset/sprites/[TITLE CARD].png
-talking.tscn::PackedScene::7715344698875558944::1797130714::0::1::::<><><>0<>0<><>::uid://bt4v71oquepeq::::res://scrips/TalkingStage.gd
-::res://scrips/::1796815893
+::res://::1797327171
+::res://Assets/::1797327894
+chief_portrait.png::CompressedTexture2D::4595155853593304489::1797327067::1797327067::1::::<><><>0<>0<>dc5f581f523a90594a914b830ada92db<>res://.godot/imported/chief_portrait.png-af234989bb678e8928b6cb24d735b165.ctex::
+Detective walk.png::CompressedTexture2D::8281355601652206202::1797327067::1797327067::1::::<><><>0<>0<>ac47fbfa9d3771e6773cb2b49aad8fd2<>res://.godot/imported/Detective walk.png-d578f502cd13f609d124ccfe9ddd8285.ctex::
+Detective walk_0007.png::CompressedTexture2D::3305919332555879667::1797327067::1797327067::1::::<><><>0<>0<>5e7ecbb7524dce2d9343063079fa375c<>res://.godot/imported/Detective walk_0007.png-d2d4b9d7b82bf176a77df9182ad2f1d4.ctex::
+detective_portrait.png::CompressedTexture2D::2546033836244068048::1797327067::1797327067::1::::<><><>0<>0<>3342f49a6300bcd535d924c3bb12ea9d<>res://.godot/imported/detective_portrait.png-d2a5dd302d78cbdf942bd7b7a14f681c.ctex::
+folder (1).png::CompressedTexture2D::7836139030453300951::1797327067::1797327067::1::::<><><>0<>0<>3d0930280704e4d204888f4363fa84af<>res://.godot/imported/folder (1).png-2052b171f072bacf171ad6b873bec546.ctex::
+idle.png::CompressedTexture2D::9051232699633532136::1797327067::1797327068::1::::<><><>0<>0<>1e69edef553fab1c6c180b5616219cd2<>res://.godot/imported/idle.png-f4d4ae5668b87a1c91dd66979f2564cc.ctex::
+KimsBitHand.ttf::FontFile::3371624323811679803::1797327067::1797327067::1::::<><><>0<>0<>eb9c0e706e2715f4ab1034fde101aade<>res://.godot/imported/KimsBitHand.ttf-3d92c9ab1a193b8485a55a9d40cfe1a8.fontdata::
+pansyhand.ttf::FontFile::2932301098561330160::1797327067::1797327067::1::::<><><>0<>0<>86c0e1c32391c0abe3a9508b24ab46c9<>res://.godot/imported/pansyhand.ttf-21f5352a5a4891498db73a4d5def68e9.fontdata::
+paper.png::CompressedTexture2D::6884078277775076698::1797327067::1797327067::1::::<><><>0<>0<>48ba140124f7df48ab728f83e1e0792a<>res://.godot/imported/paper.png-8ddf38491959bdccfaea64467966ff8f.ctex::
+police station.png::CompressedTexture2D::1940737567434106230::1797327067::1797327068::1::::<><><>0<>0<>afb1857406ed1c11587ced7426f3fbcd<>res://.godot/imported/police station.png-49b1a8c24c3c2fc72300d3aea279b52f.ctex::
+Screenshot_2026-11-29_163350.png::CompressedTexture2D::4492974442011527985::1797327894::1797327894::1::::<><><>0<>0<>89b0f97e7b381d6008de7cdee90a39f4<>res://.godot/imported/Screenshot_2026-11-29_163350.png-16dc2d4181fbbb0f2142ce66fefd91a2.ctex::
+Text Box Long.png::CompressedTexture2D::1320435887348786140::1797327067::1797327067::1::::<><><>0<>0<>cedf2d6d7efa0c0c83386d8e61d72d53<>res://.godot/imported/Text Box Long.png-868599be0af023b7371aafc0cc8c0083.ctex::
+Walk Detective.png::CompressedTexture2D::9186970172559686310::1797327067::1797327067::1::::<><><>0<>0<>f3bda45a376c8251437fbc0e6c144b90<>res://.godot/imported/Walk Detective.png-8e643ecce836f0f39b8678f8d9d48b20.ctex::
+walk.png::CompressedTexture2D::1026108401374850983::1797327067::1797327068::1::::<><><>0<>0<>12a91ab6a9cb5df6f80f4e647e5c54a2<>res://.godot/imported/walk.png-94b13513240aeacb1f8ac46e5e577dee.ctex::
+::res://Assets/sprites/::1797326399
+[TITLE CARD].png::CompressedTexture2D::6989671221490162694::1797145092::1797326399::1::::<><><>0<>0<>112276acb429ab638ba6b2014f935c4f<>res://.godot/imported/[TITLE CARD].png-47c163857c35f7cfc8dbce867b5b8828.ctex::
+::res://Levels/::1796600118
+::res://Scene/::1797327829
+ChoiceBox.tscn::PackedScene::8901171597458999460::1797327014::0::1::::<><><>0<>0<><>::
+detective.tscn::PackedScene::4434645458496838163::1797327014::0::1::::<><><>0<>0<><>::
+dialogue_box.tscn::PackedScene::4417353513260036229::1797327014::0::1::::<><><>0<>0<><>::
+document_viewer.tscn::PackedScene::3361017103462991811::1797327014::0::1::::<><><>0<>0<><>::
+fade_layer.tscn::PackedScene::5264186998268822994::1797327014::0::1::::<><><>0<>0<><>::
+interactable.tscn::PackedScene::4363635760412360741::1797327014::0::1::::<><><>0<>0<><>::
+main.tscn::PackedScene::2302010345415989318::1797325957::0::1::::<><><>0<>0<><>::uid://b8w0sfi6bol3q::::res://Scrips/main.gd
+Main_menu.tscn::PackedScene::8908097345233768940::1797327829::0::1::::<><><>0<>0<><>::uid://b7egk7rj373au::::res://Scrips/Main_Menu.gd<>uid://c6t34mtmakmju::::res://Assets/sprites/[TITLE CARD].png<>uid://s2vnendrvtqy::::res://Assets/Text Box Long.png<>uid://bobifo8ey4g80::::res://Assets/KimsBitHand.ttf
+chapter_1_office.tscn::PackedScene::4186362045465401134::1797327014::0::1::::<><><>0<>0<><>::uid://dlwo4whfai7vn::::res://Scrips/chapter_1_office.gd<>res://Assets/police station.png<>res://Scene/interactable.tscn<>res://Scene/detective.tscn<>res://Assets/pansyhand.ttf<>res://Scene/document_viewer.tscn<>res://Scene/fade_layer.tscn<>res://Scene/dialogue_box.tscn
+talking.tscn::PackedScene::7715344698875558944::1797325957::0::1::::<><><>0<>0<><>::uid://bt4v71oquepeq::::res://Scrips/TalkingStage.gd
+::res://Scrips/::1797327008
+case_file.gd::GDScript::3875651363860945758::1797327008::0::1::::<>Area2D<><>0<>0<><>::
+case_viewer.gd::GDScript::7028562764527073476::1797327008::0::1::::<>Control<><>0<>0<><>::
+chapter_1_office.gd::GDScript::7977658634163810295::1797327008::0::1::::<>Node2D<><>0<>0<><>::
+choice_box.gd::GDScript::6157518070204024810::1797327008::0::1::::<>CanvasLayer<><>0<>0<><>::
+detective.gd::GDScript::7798913327398082551::1797327008::0::1::::<>CharacterBody2D<><>0<>0<><>::
+dialogue_box.gd::GDScript::3027519783832536162::1797327008::0::1::::<>CanvasLayer<><>0<>0<><>::
 main.gd::GDScript::4749619179832518996::1796800756::0::1::::<>Node2D<><>0<>0<><>::
-Main_Menu.gd::GDScript::4641105058478530212::1797136103::0::1::::<>Control<><>0<>0<><>::
-TalkingStage.gd::GDScript::3781209257924736052::1796815893::0::1::::<>Control<><>0<>0<><>::
+Main_Menu.gd::GDScript::4641105058478530212::1797326534::0::1::::<>Control<><>0<>0<><>::
+TalkingStage.gd::GDScript::3781209257924736052::1797145092::0::1::::<>Control<><>0<>0<><>::

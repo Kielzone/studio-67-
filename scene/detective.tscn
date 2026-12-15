@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://b4gf7y8tecdtr"]
+
+[ext_resource type="Script" uid="uid://djd370km1dex8" path="res://Script/detective.gd" id="1_dmdfp"]
+[ext_resource type="Texture2D" uid="uid://d35ib6la5vyhq" path="res://Assets/Walk Detective.png" id="2_8u120"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dmdfp"]
+atlas = ExtResource("2_8u120")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w7bri"]
+atlas = ExtResource("2_8u120")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k7jnt"]
+atlas = ExtResource("2_8u120")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ufg76"]
+atlas = ExtResource("2_8u120")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3i3l"]
+atlas = ExtResource("2_8u120")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ooixp"]
+atlas = ExtResource("2_8u120")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mmop5"]
+atlas = ExtResource("2_8u120")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pu506"]
+atlas = ExtResource("2_8u120")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxjdh"]
+atlas = ExtResource("2_8u120")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ikith"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dmdfp")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w7bri")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k7jnt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ufg76")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i3i3l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ooixp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mmop5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pu506")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxjdh")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pkseg"]
+size = Vector2(27.335985, 53.118652)
+
+[node name="Detective" type="CharacterBody2D" unique_id=534684001 groups=["player"]]
+script = ExtResource("1_dmdfp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1510009600]
+position = Vector2(191.99998, 509.2294)
+scale = Vector2(6.570156, 6.944669)
+sprite_frames = SubResource("SpriteFrames_ikith")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2016092066]
+position = Vector2(191.75, 510.00003)
+scale = Vector2(5.0299997, 4.932352)
+shape = SubResource("RectangleShape2D_pkseg")

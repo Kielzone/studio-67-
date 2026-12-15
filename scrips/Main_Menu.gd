@@ -1,7 +1,7 @@
 extends Control
 
 # It can replace "res://scene/talking.tscn" with something else for example hame someting
-@export var game_scene_path: String = "res://scene/talking.tscn"
+@export var game_scene_path: String = "res://Scene/chapter_1_office.tscn"
 
 var _main_menu: VBoxContainer
 var _options_menu: VBoxContainer

@@ -1,10 +1,13 @@
+PointLight2D
+WorldEnvironment
+RichTextLabel
+TextEdit
 TextureButton
 TextureRect
 VBoxContainer
 CenterContainer
 BoxContainer
 ColorRect
-RichTextLabel
 Label
 MarginContainer
 PanelContainer

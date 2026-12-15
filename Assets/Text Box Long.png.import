@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6t34mtmakmju"
-path="res://.godot/imported/[TITLE CARD].png-04ed6a70052f07a8b9dfc239a2fb76c6.ctex"
+uid="uid://s2vnendrvtqy"
+path="res://.godot/imported/Text Box Long.png-868599be0af023b7371aafc0cc8c0083.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://asset/sprites/[TITLE CARD].png"
-dest_files=["res://.godot/imported/[TITLE CARD].png-04ed6a70052f07a8b9dfc239a2fb76c6.ctex"]
+source_file="res://Assets/Text Box Long.png"
+dest_files=["res://.godot/imported/Text Box Long.png-868599be0af023b7371aafc0cc8c0083.ctex"]
 
 [params]
 

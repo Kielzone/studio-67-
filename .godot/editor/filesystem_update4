@@ -1,4 +1,4 @@
-res://scene/talking.tscn
-res://Main_Menu.gd
-res://scene/Main_menu.tscn
-res://scrips/Main_Menu.gd
+res://Scene/Main_menu.tscn
+res://Scrips/Main_Menu.gd
+res://Scene/interactable.tscn
+res://Scene/chapter_1_office.tscn

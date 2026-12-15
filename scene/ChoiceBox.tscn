@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dy2184cjpucg7"]
+
+[ext_resource type="Script" uid="uid://cty0om8i6hi4i" path="res://Script/choice_box.gd" id="1_e44k1"]
+
+[node name="ChoiceBox" type="CanvasLayer" unique_id=1783073443]
+script = ExtResource("1_e44k1")
+
+[node name="Panel" type="Control" parent="." unique_id=1010326631]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Dim" type="ColorRect" parent="Panel" unique_id=1980605330]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.007843138, 0.007843138, 0.007843138, 0.3764706)
+
+[node name="Buttons" type="VBoxContainer" parent="Panel" unique_id=993058793]
+layout_mode = 0
+offset_left = 438.0
+offset_top = 250.0
+offset_right = 838.0
+offset_bottom = 450.0
+theme_override_constants/separation = 20

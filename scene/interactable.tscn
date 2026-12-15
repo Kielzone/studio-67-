@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://b3f1pcu6jgcs0"]
+
+[ext_resource type="Script" uid="uid://bvhnn87mk338m" path="res://Script/case_file.gd" id="1_8s6bd"]
+[ext_resource type="FontFile" uid="uid://bh1otnx7td0pg" path="res://Assets/pansyhand.ttf" id="2_pmsje"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ikith"]
+size = Vector2(340, 140)
+
+[sub_resource type="LabelSettings" id="LabelSettings_8s6bd"]
+font = ExtResource("2_pmsje")
+font_size = 50
+outline_size = 5
+outline_color = Color(0.057996348, 0.057996348, 0.05799634, 1)
+
+[node name="CaseFile" type="Area2D" unique_id=1392836949]
+script = ExtResource("1_8s6bd")
+
+[node name="DeskPlaceholder" type="ColorRect" parent="." unique_id=797680578]
+offset_left = -130.0
+offset_top = -120.0
+offset_right = 130.0
+color = Color(0.41960785, 0.2901961, 0.18039216, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1961168833]
+position = Vector2(1, -58)
+shape = SubResource("RectangleShape2D_ikith")
+
+[node name="Prompt" type="Label" parent="." unique_id=275163020]
+offset_left = -172.0
+offset_top = -169.0
+offset_right = 171.0
+offset_bottom = -146.0
+label_settings = SubResource("LabelSettings_8s6bd")

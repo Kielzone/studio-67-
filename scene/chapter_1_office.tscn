@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://b0v51htmbkvji"]
+
+[ext_resource type="Script" uid="uid://dlwo4whfai7vn" path="res://Scrips/chapter_1_office.gd" id="1_at8d6"]
+[ext_resource type="Texture2D" uid="uid://2wdwt2lpm2es" path="res://Assets/police station.png" id="1_cbmxq"]
+[ext_resource type="PackedScene" uid="uid://b3f1pcu6jgcs0" path="res://Scene/interactable.tscn" id="3_hkiyg"]
+[ext_resource type="PackedScene" uid="uid://b4gf7y8tecdtr" path="res://Scene/detective.tscn" id="4_00dw0"]
+[ext_resource type="FontFile" uid="uid://bh1otnx7td0pg" path="res://Assets/pansyhand.ttf" id="5_hy8qq"]
+[ext_resource type="PackedScene" uid="uid://bn5dpwrehim6f" path="res://Scene/document_viewer.tscn" id="6_5fnms"]
+[ext_resource type="PackedScene" uid="uid://chaanjyg3dv8e" path="res://Scene/fade_layer.tscn" id="7_at8d6"]
+[ext_resource type="PackedScene" uid="uid://b362fxa8lvh06" path="res://Scene/dialogue_box.tscn" id="8_00dw0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ikith"]
+font = ExtResource("5_hy8qq")
+font_size = 50
+outline_size = 4
+outline_color = Color(0.019925633, 0.019925632, 0.019925632, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_hi6dg"]
+font = ExtResource("5_hy8qq")
+font_size = 50
+outline_size = 17
+outline_color = Color(0.02745098, 0.02745098, 0.02745098, 1)
+shadow_color = Color(0.042275548, 0.05419054, 0.009043001, 0)
+
+[node name="Chapter1_Office" type="Node2D" unique_id=1932381179]
+script = ExtResource("1_at8d6")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=305859320]
+position = Vector2(642.25, 357)
+scale = Vector2(0.9972592, 0.9916434)
+texture = ExtResource("1_cbmxq")
+
+[node name="CaseFile" parent="." unique_id=1392836949 instance=ExtResource("3_hkiyg")]
+position = Vector2(900, 600)
+
+[node name="Detective" parent="." unique_id=534684001 instance=ExtResource("4_00dw0")]
+position = Vector2(-7, -13)
+
+[node name="Question" type="Label" parent="Detective" unique_id=1273597848]
+visible = false
+offset_left = 186.0
+offset_top = 304.0
+offset_right = 226.0
+offset_bottom = 348.0
+text = "?"
+label_settings = SubResource("LabelSettings_ikith")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=600894306]
+
+[node name="Prompt" type="Label" parent="UI" unique_id=616822942]
+visible = false
+offset_left = 712.0
+offset_top = 409.0
+offset_right = 1101.0
+offset_bottom = 470.0
+text = "Press E to check the case file"
+label_settings = SubResource("LabelSettings_hi6dg")
+
+[node name="CaseViewer" parent="UI" unique_id=345007212 instance=ExtResource("6_5fnms")]
+
+[node name="FadeLayer" parent="." unique_id=2094776812 instance=ExtResource("7_at8d6")]
+
+[node name="DialogueBox" parent="." unique_id=1766884211 instance=ExtResource("8_00dw0")]
