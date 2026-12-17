@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://b3f1pcu6jgcs0"]
 
-[ext_resource type="Script" uid="uid://bvhnn87mk338m" path="res://Script/case_file.gd" id="1_8s6bd"]
+[ext_resource type="Script" uid="uid://bvhnn87mk338m" path="res://Scrips/case_file.gd" id="1_8s6bd"]
 [ext_resource type="FontFile" uid="uid://bh1otnx7td0pg" path="res://Assets/pansyhand.ttf" id="2_pmsje"]
+[ext_resource type="Texture2D" uid="uid://dbbuui8dt7v5c" path="res://Assets/table.png" id="2_u2sa6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ikith"]
 size = Vector2(340, 140)
@@ -15,7 +16,13 @@ outline_color = Color(0.057996348, 0.057996348, 0.05799634, 1)
 [node name="CaseFile" type="Area2D" unique_id=1392836949]
 script = ExtResource("1_8s6bd")
 
+[node name="Table" type="Sprite2D" parent="." unique_id=1543745645]
+position = Vector2(1.9354763, -67)
+scale = Vector2(3.436185, 3.0645158)
+texture = ExtResource("2_u2sa6")
+
 [node name="DeskPlaceholder" type="ColorRect" parent="." unique_id=797680578]
+visible = false
 offset_left = -130.0
 offset_top = -120.0
 offset_right = 130.0

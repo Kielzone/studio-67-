@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d0mkple4es5i"]
+
+[ext_resource type="Texture2D" uid="uid://s2vnendrvtqy" path="res://Assets/Text Box Long.png" id="1_j6ury"]
+[ext_resource type="FontFile" uid="uid://bobifo8ey4g80" path="res://Assets/KimsBitHand.ttf" id="2_qchst"]
+
+[node name="Node2D" type="Node2D" unique_id=133885828]
+
+[node name="Start" type="TextureButton" parent="." unique_id=989100414]
+texture_normal = ExtResource("1_j6ury")
+texture_hover = ExtResource("1_j6ury")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Start" unique_id=1456424337]
+oversampling_with_scale = 1
+layout_mode = 0
+offset_left = 121.0
+offset_top = 13.0
+offset_right = 225.0
+offset_bottom = 57.0
+theme_override_fonts/normal_font = ExtResource("2_qchst")
+theme_override_font_sizes/normal_font_size = 42
+text = "PLAY"

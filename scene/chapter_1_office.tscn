@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dlwo4whfai7vn" path="res://Scrips/chapter_1_office.gd" id="1_at8d6"]
 [ext_resource type="Texture2D" uid="uid://2wdwt2lpm2es" path="res://Assets/police station.png" id="1_cbmxq"]
+[ext_resource type="Texture2D" uid="uid://dbbuui8dt7v5c" path="res://Assets/table.png" id="3_4bv8p"]
 [ext_resource type="PackedScene" uid="uid://b3f1pcu6jgcs0" path="res://Scene/interactable.tscn" id="3_hkiyg"]
 [ext_resource type="PackedScene" uid="uid://b4gf7y8tecdtr" path="res://Scene/detective.tscn" id="4_00dw0"]
 [ext_resource type="FontFile" uid="uid://bh1otnx7td0pg" path="res://Assets/pansyhand.ttf" id="5_hy8qq"]
@@ -30,6 +31,12 @@ position = Vector2(642.25, 357)
 scale = Vector2(0.9972592, 0.9916434)
 texture = ExtResource("1_cbmxq")
 
+[node name="Table" type="Sprite2D" parent="." unique_id=1279634247]
+visible = false
+position = Vector2(911, 531)
+scale = Vector2(3.1290324, 3.1290326)
+texture = ExtResource("3_4bv8p")
+
 [node name="CaseFile" parent="." unique_id=1392836949 instance=ExtResource("3_hkiyg")]
 position = Vector2(900, 600)
 
@@ -37,7 +44,6 @@ position = Vector2(900, 600)
 position = Vector2(-7, -13)
 
 [node name="Question" type="Label" parent="Detective" unique_id=1273597848]
-visible = false
 offset_left = 186.0
 offset_top = 304.0
 offset_right = 226.0
