@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c6t34mtmakmju" path="res://Assets/sprites/[TITLE CARD].png" id="2_ycrsp"]
 [ext_resource type="Texture2D" uid="uid://s2vnendrvtqy" path="res://Assets/Text Box Long.png" id="3_ycrsp"]
 [ext_resource type="FontFile" uid="uid://bobifo8ey4g80" path="res://Assets/KimsBitHand.ttf" id="4_03lrs"]
+[ext_resource type="Texture2D" uid="uid://dg6rr50c4nuhp" path="res://Assets/Clicked Text Box Long.png" id="5_4r2h4"]
 
 [node name="Control" type="Control" unique_id=103691603]
 layout_mode = 3
@@ -45,25 +46,28 @@ offset_transform_position = Vector2(0, -30)
 offset_transform_scale = Vector2(2, 2)
 texture = ExtResource("2_ycrsp")
 
-[node name="Start" type="TextureButton" parent="CenterContainer/VBoxContainer/VBoxContainer" unique_id=885486349]
+[node name="Start" type="TextureButton" parent="CenterContainer/VBoxContainer/VBoxContainer" unique_id=1645139546]
 layout_mode = 2
 texture_normal = ExtResource("3_ycrsp")
-texture_hover = ExtResource("3_ycrsp")
+texture_pressed = ExtResource("5_4r2h4")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/VBoxContainer/VBoxContainer/Start" unique_id=357336436]
+[node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/VBoxContainer/VBoxContainer/Start" unique_id=1369407960]
 oversampling_with_scale = 1
 layout_mode = 0
-offset_left = 121.0
-offset_top = 13.0
-offset_right = 225.0
-offset_bottom = 57.0
+offset_left = 114.0
+offset_top = 10.0
+offset_right = 218.0
+offset_bottom = 54.0
+mouse_filter = 2
 theme_override_fonts/normal_font = ExtResource("4_03lrs")
 theme_override_font_sizes/normal_font_size = 42
 text = "PLAY"
+scroll_active = false
 
 [node name="Options" type="TextureButton" parent="CenterContainer/VBoxContainer/VBoxContainer" unique_id=907999700]
 layout_mode = 2
 texture_normal = ExtResource("3_ycrsp")
+texture_pressed = ExtResource("5_4r2h4")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/VBoxContainer/VBoxContainer/Options" unique_id=1556363995]
 layout_mode = 0
@@ -71,6 +75,7 @@ offset_left = 108.0
 offset_top = 10.0
 offset_right = 247.0
 offset_bottom = 60.0
+mouse_filter = 2
 theme_override_fonts/normal_font = ExtResource("4_03lrs")
 theme_override_font_sizes/normal_font_size = 42
 text = "(Demo)"
@@ -78,13 +83,15 @@ text = "(Demo)"
 [node name="Quit" type="TextureButton" parent="CenterContainer/VBoxContainer/VBoxContainer" unique_id=463480637]
 layout_mode = 2
 texture_normal = ExtResource("3_ycrsp")
+texture_pressed = ExtResource("5_4r2h4")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/VBoxContainer/VBoxContainer/Quit" unique_id=2046299683]
 layout_mode = 0
-offset_left = 120.0
-offset_top = 15.0
-offset_right = 199.0
-offset_bottom = 67.0
+offset_left = 124.0
+offset_top = 6.0
+offset_right = 203.0
+offset_bottom = 58.0
+mouse_filter = 2
 theme_override_fonts/normal_font = ExtResource("4_03lrs")
 theme_override_font_sizes/normal_font_size = 42
 text = "Quit"

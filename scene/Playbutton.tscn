@@ -3,13 +3,20 @@
 [ext_resource type="Texture2D" uid="uid://s2vnendrvtqy" path="res://Assets/Text Box Long.png" id="1_j6ury"]
 [ext_resource type="FontFile" uid="uid://bobifo8ey4g80" path="res://Assets/KimsBitHand.ttf" id="2_qchst"]
 
-[node name="Node2D" type="Node2D" unique_id=133885828]
+[node name="Control" type="Control" unique_id=281050670]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="Start" type="TextureButton" parent="." unique_id=989100414]
+[node name="Start" type="TextureButton" parent="." unique_id=1603862829]
+layout_mode = 0
 texture_normal = ExtResource("1_j6ury")
 texture_hover = ExtResource("1_j6ury")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="Start" unique_id=1456424337]
+[node name="RichTextLabel" type="RichTextLabel" parent="Start" unique_id=668136685]
 oversampling_with_scale = 1
 layout_mode = 0
 offset_left = 121.0

@@ -1,7 +1,8 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1797413774
-::res://Assets/::1797395728
+::res://::1797579848
+::res://Assets/::1797580188
 chief_portrait.png::CompressedTexture2D::4595155853593304489::1797328504::1797395648::1::::<><><>0<>0<>dc5f581f523a90594a914b830ada92db<>res://.godot/imported/chief_portrait.png-af234989bb678e8928b6cb24d735b165.ctex::
+Clicked Text Box Long.png::CompressedTexture2D::7645454985107537285::1797580183::1797580190::1::::<><><>0<>0<>98e0566a007fc8301d4a2bae68f08351<>res://.godot/imported/Clicked Text Box Long.png-5ae4378d376c32ef2792707f2886a300.ctex::
 Detective walk.png::CompressedTexture2D::8281355601652206202::1797328504::1797395648::1::::<><><>0<>0<>ac47fbfa9d3771e6773cb2b49aad8fd2<>res://.godot/imported/Detective walk.png-d578f502cd13f609d124ccfe9ddd8285.ctex::
 Detective walk_0007.png::CompressedTexture2D::3305919332555879667::1797328504::1797395648::1::::<><><>0<>0<>5e7ecbb7524dce2d9343063079fa375c<>res://.godot/imported/Detective walk_0007.png-d2d4b9d7b82bf176a77df9182ad2f1d4.ctex::
 detective_portrait.png::CompressedTexture2D::2546033836244068048::1797328504::1797395648::1::::<><><>0<>0<>3342f49a6300bcd535d924c3bb12ea9d<>res://.godot/imported/detective_portrait.png-d2a5dd302d78cbdf942bd7b7a14f681c.ctex::
@@ -19,7 +20,7 @@ walk.png::CompressedTexture2D::1026108401374850983::1797328504::1797395648::1:::
 ::res://Assets/sprites/::1797395648
 [TITLE CARD].png::CompressedTexture2D::6989671221490162694::1797328504::1797395648::1::::<><><>0<>0<>112276acb429ab638ba6b2014f935c4f<>res://.godot/imported/[TITLE CARD].png-47c163857c35f7cfc8dbce867b5b8828.ctex::
 ::res://Levels/::1796600118
-::res://Scene/::1797396299
+::res://Scene/::1797580109
 chapter_1_office.tscn::PackedScene::4186362045465401134::1797396299::0::1::::<><><>0<>0<><>::uid://dlwo4whfai7vn::::res://Scrips/chapter_1_office.gd<>uid://2wdwt2lpm2es::::res://Assets/police station.png<>uid://dbbuui8dt7v5c::::res://Assets/table.png<>uid://b3f1pcu6jgcs0::::res://Scene/interactable.tscn<>uid://b4gf7y8tecdtr::::res://Scene/detective.tscn<>uid://bh1otnx7td0pg::::res://Assets/pansyhand.ttf<>uid://bn5dpwrehim6f::::res://Scene/document_viewer.tscn<>uid://chaanjyg3dv8e::::res://Scene/fade_layer.tscn<>uid://b362fxa8lvh06::::res://Scene/dialogue_box.tscn
 ChoiceBox.tscn::PackedScene::8901171597458999460::1797328504::0::1::::<><><>0<>0<><>::uid://cty0om8i6hi4i::::res://Script/choice_box.gd
 detective.tscn::PackedScene::4434645458496838163::1797328504::0::1::::<><><>0<>0<><>::uid://djd370km1dex8::::res://Script/detective.gd<>uid://d35ib6la5vyhq::::res://Assets/Walk Detective.png
@@ -28,9 +29,10 @@ document_viewer.tscn::PackedScene::3361017103462991811::1797328504::0::1::::<><>
 fade_layer.tscn::PackedScene::5264186998268822994::1797328504::0::1::::<><><>0<>0<><>::
 interactable.tscn::PackedScene::4363635760412360741::1797396241::0::1::::<><><>0<>0<><>::uid://bvhnn87mk338m::::res://Scrips/case_file.gd<>uid://bh1otnx7td0pg::::res://Assets/pansyhand.ttf<>uid://dbbuui8dt7v5c::::res://Assets/table.png
 main.tscn::PackedScene::2302010345415989318::1797328504::0::1::::<><><>0<>0<><>::uid://b8w0sfi6bol3q::::res://Scrips/main.gd
-Main_menu.tscn::PackedScene::8908097345233768940::1797328504::0::1::::<><><>0<>0<><>::uid://b7egk7rj373au::::res://Scrips/Main_Menu.gd<>uid://b5aovrk21fybh::::res://Assets/Screenshot_2026-11-29_163350.png<>uid://c6t34mtmakmju::::res://Assets/sprites/[TITLE CARD].png<>uid://s2vnendrvtqy::::res://Assets/Text Box Long.png<>uid://bobifo8ey4g80::::res://Assets/KimsBitHand.ttf
+Main_menu.tscn::PackedScene::8908097345233768940::1797580109::0::1::::<><><>0<>0<><>::uid://b7egk7rj373au::::res://Scrips/Main_Menu.gd<>uid://b5aovrk21fybh::::res://Assets/Screenshot_2026-11-29_163350.png<>uid://c6t34mtmakmju::::res://Assets/sprites/[TITLE CARD].png<>uid://s2vnendrvtqy::::res://Assets/Text Box Long.png<>uid://bobifo8ey4g80::::res://Assets/KimsBitHand.ttf
+Playbutton.tscn::PackedScene::262923241681613308::1797576266::0::1::::<><><>0<>0<><>::uid://s2vnendrvtqy::::res://Assets/Text Box Long.png<>uid://bobifo8ey4g80::::res://Assets/KimsBitHand.ttf
 talking.tscn::PackedScene::7715344698875558944::1797328504::0::1::::<><><>0<>0<><>::uid://bt4v71oquepeq::::res://Scrips/TalkingStage.gd
-::res://Scrips/::1797328504
+::res://Scrips/::1797576888
 case_file.gd::GDScript::3875651363860945758::1797328504::0::1::::<>Area2D<><>0<>0<><>::
 case_viewer.gd::GDScript::7028562764527073476::1797328504::0::1::::<>Control<><>0<>0<><>::
 chapter_1_office.gd::GDScript::7977658634163810295::1797328504::0::1::::<>Node2D<><>0<>0<><>::
@@ -38,5 +40,5 @@ choice_box.gd::GDScript::6157518070204024810::1797328504::0::1::::<>CanvasLayer<
 detective.gd::GDScript::7798913327398082551::1797328504::0::1::::<>CharacterBody2D<><>0<>0<><>::
 dialogue_box.gd::GDScript::3027519783832536162::1797328504::0::1::::<>CanvasLayer<><>0<>0<><>::
 main.gd::GDScript::4749619179832518996::1796800756::0::1::::<>Node2D<><>0<>0<><>::
-Main_Menu.gd::GDScript::4641105058478530212::1797328504::0::1::::<>Control<><>0<>0<><>::
+Main_Menu.gd::GDScript::4641105058478530212::1797576888::0::1::::<>Control<><>0<>0<><>::
 TalkingStage.gd::GDScript::3781209257924736052::1797145092::0::1::::<>Control<><>0<>0<><>::
